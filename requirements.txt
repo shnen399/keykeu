@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+apscheduler
+requests
+bs4
+lxml
